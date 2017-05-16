@@ -12,7 +12,7 @@ The little box-selecter tells the program how many months ahead to get informati
 
 ![](http://i.imgur.com/5VErSi2.png) 
 
-> If the credentials are wrong, you will notice when synchronizing!(Which is explained below) An exception will be thrown specifying what is wrong.
+> If the credentials are wrong, you will notice when synchronizing! (Which is explained below) An exception will be thrown specifying what is wrong.
 
 After this first time setup has been completed you should be good to go! You can get events from today all the way to today 2 years from now. Since the start date is set from the day you perform first time setup, if you ever have any problems - return to the 'ExCon Sync Configuration' page.  
 ___
