@@ -53,3 +53,7 @@ todo
 
 ### EventInserter & EventUpdater
 These classes handle Prepared Statements for Inserting and Updating events. They are called in the EventMapper Class.
+___
+
+# Atlassian Plugin.xml
+This XML document is what holds everything together. It holds the location for both the Plugin Configuration page and the **Navigation Bar Button** at the top of the page.
