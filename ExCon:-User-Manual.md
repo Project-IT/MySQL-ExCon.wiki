@@ -3,7 +3,7 @@ ___
 ## First time installation
 After installing the plug-in you need to input your SQL Database IP and the required log-in information to be able to access the Database.  
 
-On the right hand side of the add-ons configuration page you will see a link called 'Plugin Configuration'. 
+On the right hand side of the add-ons configuration page you will see a link called 'ExCon Sync Configuration'. 
 
 ![](http://i.imgur.com/hPztrWR.png)
 
