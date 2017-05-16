@@ -8,7 +8,9 @@ On the right hand side of the add-ons configuration page you will see a link cal
 ![](http://i.imgur.com/hPztrWR.png)
 
 There you will enter the SQL server credentials and select the scope of the plug-in. 
-The little box-selecter tells the program how many months ahead to get information from.  
+The little box-selecter tells the program how many months ahead to get information from. 
+
+![](http://i.imgur.com/5VErSi2.png) 
 
 After this first time setup has been completed you should be good to go! You can get events from today all the way to today 2 years from now. Since the start date is set from the day you perform first time setup, if you ever have any problems - return to the 'ExCon Sync Configuration' page.  
 ___
