@@ -5,7 +5,7 @@ After installing the plug-in you need to input your SQL Database IP and the requ
 
 On the right hand side of the add-ons configuration page you will see a link called 'Plugin Configuration'. 
 
-![](http://i.imgur.com/yGYvU3l.png)
+![](http://imgur.com/a/YuS3t)
 
 There you will enter the SQL server credentials and select the scope of the plug-in. 
 The little box-selecter tells the program how many months ahead to get information from.  
