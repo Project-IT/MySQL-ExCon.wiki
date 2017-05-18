@@ -49,7 +49,7 @@ These classes handle the HTML requests that need to be sent to get user inputs. 
 Makes sure the people associated with the correct event are written correctly into the Database, without it there would be huge errors in the Team Calendar whenever you try to edit or delete an event.
 
 ### Last Event ID Finder
-todo
+Returns the highest ID-value of all the events. Since the ID-column of the events is auto-incrementing, it will return the ID of the most recently inserted event
 
 ### EventInserter & EventUpdater
 These classes handle Prepared Statements for Inserting and Updating events. They are called in the EventMapper Class.
